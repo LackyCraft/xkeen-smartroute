@@ -1,6 +1,7 @@
-# YouTube (already in geosite -- IP snapshot is informational only) -- resolved IPv4 snapshot, auto-generated 2026-12-21 by scripts/update_lists.py
+# YouTube (already in geosite -- IP snapshot is informational only) -- resolved IPv4 snapshot, auto-generated 2026-12-28 by scripts/update_lists.py
 # Informational only: NOT used for routing (CDN IPs rotate; this is a point-in-time DNS snapshot).
 # source domains: youtube.com, www.youtube.com, googlevideo.com, ytimg.com
+142.250.73.100
 142.251.150.4
 142.251.151.4
 142.251.152.4
@@ -9,9 +10,3 @@
 142.251.155.4
 142.251.156.4
 142.251.157.4
-64.233.180.103
-64.233.180.104
-64.233.180.105
-64.233.180.106
-64.233.180.147
-64.233.180.99
